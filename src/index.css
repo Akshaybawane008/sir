@@ -1811,7 +1811,7 @@ section {
 }
 
 .orangeborder::before{
-  content: url(assets/orangeboder.svg);
+  content: url(assets/images/orangeboder.svg);
   position: absolute;
   padding-top: 20px;
   /* left: 275px; */
@@ -1819,31 +1819,31 @@ section {
 }
 
 .orangeborder1::before{
-  content: url(assets/orangeboder.svg);
+  content: url(assets/images/orangeboder.svg);
   position: absolute;
   left: 275px;
   bottom:-25px;
 }
 .orangeborder2::before{
-  content: url(assets/orangeboder.svg);
+  content: url(assets/images/orangeboder.svg);
   position: absolute;
   /* left: 275px; */
   bottom: 30px !important;
 }
 .orangeborder3::before{
-  content: url(assets/orangeboder.svg);
+  content: url(assets/images/orangeboder.svg);
   position: absolute;
   /* left: 275px; */
   bottom: 60px !important;
 }
 .orangeborder4::before{
-  content: url(assets/orangeboder.svg);
+  content: url(assets/images/orangeboder.svg);
   position: absolute;
   left: 712px;
   bottom: 30px !important;
 }
 .orangeborder5::before{
-  content: url(assets/orangeboder.svg);
+  content: url(assets/images/orangeboder.svg);
   position: absolute;
   left: 700px;
   bottom: 115px !important;

@@ -25,7 +25,7 @@ export default function Home() {
               >
                 <div className="image-container px-5">
                   <img
-                    src="src/assets/landingimage.webp"
+                    src="src/assets/images/landingimage.webp"
                     className="img-fluid rounded "
                     alt="landing-image"
                   />
@@ -211,7 +211,7 @@ export default function Home() {
               <div
                 className="image col-lg-6 order-1 order-lg-2 img-fluid rounded "
                 style={{
-                  backgroundImage: 'url("src/assets/services-image.webp")',
+                  backgroundImage: 'url("src/assets/images/services-image.webp")',
                 }}
                 data-aos="fade-left"
                 data-aos-delay={100}

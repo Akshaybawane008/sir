@@ -1,5 +1,5 @@
-import logo from "../assets/soft_logo_org.webp";
-import line from "../assets/lineSeparatorWhite.webp";
+import logo from "../assets/images/soft_logo_org.webp";
+import line from "../assets/images/lineSeparatorWhite.webp";
 
 export default function Navbar() {
   return (
