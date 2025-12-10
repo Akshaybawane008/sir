@@ -25,7 +25,7 @@ export default function Home() {
               >
                 <div className="image-container px-5">
                   <img
-                    src="src/assets/landing-image1.webp"
+                    src="src/assets/landingimage.webp"
                     className="img-fluid rounded "
                     alt="landing-image"
                   />
